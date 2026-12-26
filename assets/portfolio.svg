@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="32" viewBox="0 0 124 32" role="img" aria-label="Portfolio" color="#211b13">
+  <title>Portfolio</title>
+  <rect width="124" height="32" rx="4" fill="#d1b27f"/>
+  <path fill="currentColor" d="M12 10h10v2.4h-7.4v2.4H23v2.4h-8.4v2.4H22V22H12Zm11 0h6a3.5 3.5 0 0 1 2.6 5.9A3.5 3.5 0 0 1 29 22h-6v-2.4h5.7a1.2 1.2 0 0 0 0-2.4H24v-2.4h4.7a1.2 1.2 0 0 0 0-2.4H23Z"/>
+  <text x="39" y="20.25" font-family="DejaVu Sans,Arial,sans-serif" font-size="11.2" font-weight="700" letter-spacing="0.8" fill="#211b13">PORTFOLIO</text>
+</svg>
